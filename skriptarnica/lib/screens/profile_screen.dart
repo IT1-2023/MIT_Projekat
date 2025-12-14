@@ -63,8 +63,8 @@ class ProfileScreen extends StatelessWidget {
                   const Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      TitelesTextWidget(label: "Masa Saranovic"),
-                      SubtitleTextWidget(label: "masa.saranovic@uns.ac.rs")
+                      TitelesTextWidget(label: "Jovana Tomanic"),
+                      SubtitleTextWidget(label: "tomanic.it1.2023@uns.ac.rs")
                     ],
                   )
                 ],
